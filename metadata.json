@@ -1,0 +1,6 @@
+{
+  "name": "Cute Scientific Calculator",
+  "description": "A modern, cute and fully functional scientific calculator with DEG/RAD modes, calculation history, keyboard shortcuts, and pastel themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
